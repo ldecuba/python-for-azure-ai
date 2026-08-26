@@ -1,0 +1,3 @@
+Expenses under 50 EUR can be submitted without a receipt.
+All other expenses require a receipt uploaded within 30 days of purchase.
+Travel expenses are reimbursed at the standard mileage rate published each January.

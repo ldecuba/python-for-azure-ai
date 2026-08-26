@@ -1,0 +1,28 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Lab output files (generated when you run the labs)
+labs/**/deployments.json
+labs/**/log.jsonl
+labs/**/qa_log.txt
+labs/**/*.md
+!labs/**/README.md
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
